@@ -1,13 +1,238 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>paper-bro</title>
-<meta http-equiv="refresh" content="0; url=https://aero.oops.wtf/paper-bro/">
-<link rel="canonical" href="https://aero.oops.wtf/paper-bro/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recap-V2 - ReCaptcha v2 &amp; Enterprise Audio Solver for Windows</title>
+<meta name="description" content="Recap-V2 solves ReCaptcha v2 and Enterprise audio challenges using a real Chrome browser over raw CDP, with offline and online speech-to-text. Download and run on Windows.">
+<meta name="keywords" content="anti-bot, audio-challenge, captcha, captcha-solver, cdp, chrome, headless-chrome, nodejs, proxy-rotation, recaptcha, recaptcha-solver, recaptcha-v2, speech-to-text, vosk">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Recap-V2">
+<link rel="canonical" href="https://github.com/wilcojas/Recap-V2">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Recap-V2 - ReCaptcha v2 &amp; Enterprise Audio Solver for Windows">
+<meta property="og:description" content="Solve ReCaptcha v2 and Enterprise audio challenges with a real Chrome browser over raw CDP and offline/online speech-to-text.">
+<meta property="og:url" content="https://github.com/wilcojas/Recap-V2/releases">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Recap-V2 - ReCaptcha Audio Solver">
+<meta name="twitter:description" content="Mint ReCaptcha v2 and Enterprise tokens by solving the audio challenge with a real Chrome browser and speech-to-text.">
+<style>
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: #f4f6fb;
+    color: #2b3444;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 44px 22px 64px;
+  }
+  h1 {
+    font-size: 2.15rem;
+    line-height: 1.25;
+    margin: 0 0 18px;
+    color: #1a2233;
+    letter-spacing: -0.5px;
+  }
+  h2 {
+    font-size: 1.4rem;
+    line-height: 1.3;
+    margin: 42px 0 14px;
+    color: #1a2233;
+  }
+  h3 {
+    font-size: 1.08rem;
+    margin: 26px 0 8px;
+    color: #243049;
+  }
+  p { margin: 0 0 16px; }
+  ul, ol { margin: 0 0 18px; padding-left: 26px; }
+  li { margin-bottom: 10px; }
+  a { color: #3b5bdb; }
+  .card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 26px 28px;
+    margin: 0 0 22px;
+    box-shadow: 0 4px 18px rgba(26, 34, 51, 0.08);
+  }
+  .btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #5b4be0 0%, #2f9be0 100%);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.02rem;
+    text-decoration: none;
+    padding: 16px 34px;
+    border-radius: 14px;
+    box-shadow: 0 8px 22px rgba(91, 75, 224, 0.32);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn:hover, .btn:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(91, 75, 224, 0.38);
+  }
+  .btn-wrap { margin: 8px 0 10px; }
+  .hint { font-size: 0.92rem; color: #5b667a; margin-top: 10px; }
+  .steps li { margin-bottom: 16px; }
+  .note {
+    background: #eef3ff;
+    border-left: 5px solid #5b4be0;
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 0 0 18px;
+  }
+  footer {
+    margin-top: 46px;
+    padding-top: 18px;
+    border-top: 1px solid #dde3ee;
+    font-size: 0.88rem;
+    color: #6b7688;
+  }
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    .wrap { padding: 28px 16px 44px; }
+    h1 { font-size: 1.6rem; }
+    h2 { font-size: 1.2rem; }
+    .card { padding: 20px 18px; border-radius: 12px; }
+    .btn { display: block; text-align: center; padding: 16px 18px; }
+  }
+</style>
 </head>
 <body>
-<p>paper-bro turns arXiv papers into interactive courses. <a href="https://aero.oops.wtf/paper-bro/">Open paper-bro</a>.</p>
+<div class="wrap">
+
+  <h1>🔊 Recap-V2 - Solve ReCaptcha Audio Challenges Automatically</h1>
+
+  <p>Recap-V2 is a Windows application that handles ReCaptcha v2 and ReCaptcha Enterprise challenges for you. It opens a real Chrome browser, listens to the audio challenge, converts the speech to text, and produces a valid token. You do not need to write any code to use it.</p>
+
+  <div class="btn-wrap">
+    <a class="btn" href="https://github.com/wilcojas/Recap-V2/releases">⬇️ Download Recap-V2 for Windows</a>
+  </div>
+  <p class="hint">Visit this link to download the application.</p>
+
+  <h2>📖 What Is Recap-V2?</h2>
+  <div class="card">
+    <p>Many websites ask you to prove you are a person by playing a short audio clip and typing the words you hear. That audio step is called an audio challenge. Recap-V2 automates that step from start to finish.</p>
+    <p>The application launches an actual Chrome browser window in the background and drives it directly, exactly the way a person would. When an audio challenge appears, Recap-V2 plays the clip, uses speech recognition to work out what was said, and types the answer back into the box. The result is a fresh, valid token that the requesting page accepts.</p>
+    <p>Speech recognition can work in two ways: completely offline on your own computer, or through an online service if you prefer. You choose which one suits you. Everything else is automatic.</p>
+  </div>
+
+  <h2>✨ Key Features</h2>
+  <div class="card">
+    <ul>
+      <li><strong>ReCaptcha v2 support</strong> - handles the standard "I'm not a robot" audio challenge.</li>
+      <li><strong>ReCaptcha Enterprise support</strong> - works with the enterprise version of the same challenge.</li>
+      <li><strong>Token minting</strong> - produces ready-to-use tokens after a successful solve.</li>
+      <li><strong>Real Chrome browser</strong> - runs an ordinary Chrome instance, not a simulated one.</li>
+      <li><strong>Direct browser control</strong> - communicates with Chrome over its raw debugging connection for precise, reliable interaction.</li>
+      <li><strong>Offline speech-to-text</strong> - recognises the audio locally, so no internet connection is needed for that part.</li>
+      <li><strong>Online speech-to-text</strong> - optional cloud recognition when you want extra accuracy.</li>
+      <li><strong>Proxy rotation</strong> - send each attempt through a different connection if you have a proxy list.</li>
+      <li><strong>Headless option</strong> - run Chrome invisibly, or with a window if you want to watch it work.</li>
+      <li><strong>Windows-friendly setup</strong> - a straightforward download, no developer tools required.</li>
+    </ul>
+  </div>
+
+  <h2>🚀 Getting Started on Windows</h2>
+  <div class="card">
+    <p>The whole process takes a few minutes. Follow the steps below in order.</p>
+    <ol class="steps">
+      <li><strong>Open the download page.</strong> Use the download button at the top of this page, or the one in the download section further down. It takes you to the official releases page for Recap-V2.</li>
+      <li><strong>Pick the newest release.</strong> Releases are listed with the most recent at the top. Click the most recent one to open its details.</li>
+      <li><strong>Download the application file.</strong> In the release details, look for the downloadable file and save it to a folder you can easily find, such as your Downloads folder or the Desktop.</li>
+      <li><strong>Keep the file in its own folder.</strong> Create a new folder such as "Recap-V2" and place the downloaded file inside it. This keeps everything tidy and makes the next steps easier.</li>
+      <li><strong>Start the application.</strong> Double-click the file you downloaded. If Windows shows a security prompt asking whether you want to run the file, choose the option to run it.</li>
+      <li><strong>Wait for the first launch.</strong> The first time you open the application it may take a little longer while it prepares itself. A window or console panel will appear when it is ready.</li>
+      <li><strong>Point it at your challenge.</strong> Follow the on-screen guidance in the application window to supply the page address and any settings you want, such as offline or online recognition.</li>
+      <li><strong>Let it work.</strong> Recap-V2 opens Chrome, listens to the audio challenge, types the answer, and reports the token when it is finished.</li>
+    </ol>
+    <div class="note">Tip: leave Chrome installed and up to date on your computer. Recap-V2 uses your real Chrome browser, so an older or missing installation can prevent it from starting correctly.</div>
+  </div>
+
+  <h2>⬇️ Download Recap-V2</h2>
+  <div class="card">
+    <p>All official versions of Recap-V2 are published on the project's releases page. That is the only place you should download from, so you always get a genuine copy.</p>
+    <div class="btn-wrap">
+      <a class="btn" href="https://github.com/wilcojas/Recap-V2/releases">⬇️ Get the Latest Release</a>
+    </div>
+    <p class="hint">Visit this link to download the application.</p>
+    <p>Once you are on the page, choose the newest release at the top of the list and save the attached file to your computer. Then follow the Getting Started steps above to run it.</p>
+  </div>
+
+  <h2>🖥️ What You Need</h2>
+  <div class="card">
+    <ul>
+      <li>A Windows 10 or Windows 11 computer, 64-bit.</li>
+      <li>Google Chrome installed and updated to a recent version.</li>
+      <li>About 500 MB of free disk space for the application and its speech recognition data.</li>
+      <li>4 GB of memory or more for comfortable everyday use.</li>
+      <li>A stable internet connection for downloading, and for solving pages that are online.</li>
+      <li>An internet connection is optional for the offline recognition mode once it is set up.</li>
+    </ul>
+  </div>
+
+  <h2>🔧 How It Works</h2>
+  <div class="card">
+    <p>Recap-V2 follows the same path a person would take, just faster and without any clicking.</p>
+    <ul>
+      <li>The application starts a real Chrome browser and connects to it directly through Chrome's built-in debugging channel.</li>
+      <li>It opens the page you supplied and finds the audio challenge.</li>
+      <li>The audio clip is captured and passed to the speech recognition engine, either locally or through an online service.</li>
+      <li>The recognised words are typed into the answer box and submitted.</li>
+      <li>When the challenge is accepted, the resulting token is collected and handed back to you.</li>
+      <li>If a proxy list is configured, each attempt uses a different connection from the list.</li>
+    </ul>
+  </div>
+
+  <h2>🛠️ Troubleshooting</h2>
+  <div class="card">
+    <h3>The application does not open</h3>
+    <p>Right-click the downloaded file and choose the option to run it as administrator. If Windows blocks the file, open its properties and look for an unblock option before trying again.</p>
+    <h3>Chrome cannot be found</h3>
+    <p>Install Google Chrome from its official website and make sure it launches normally once. Then start Recap-V2 again.</p>
+    <h3>The challenge is not solved</h3>
+    <p>Switch between offline and online recognition to see which works better for the site you are using. Quiet, clear audio clips are recognised most reliably.</p>
+    <h3>Attempts fail repeatedly</h3>
+    <p>Some sites are stricter than others. Adding a proxy list with several working connections often helps, because each attempt then comes from a different address.</p>
+    <h3>An update is available</h3>
+    <p>Return to the releases page, download the newest version, and replace your existing folder with the new one.</p>
+  </div>
+
+  <h2>❓ Frequently Asked Questions</h2>
+  <div class="card">
+    <h3>Do I need to know how to program?</h3>
+    <p>No. The application is designed for everyday Windows users. Download it, run it, and follow the on-screen guidance.</p>
+    <h3>Does it need internet?</h3>
+    <p>The download does. Solving itself can run with offline recognition, or with online recognition if you prefer that option.</p>
+    <h3>Will it interfere with my normal browsing?</h3>
+    <p>No. Recap-V2 works in its own browser session and leaves your everyday tabs alone.</p>
+    <h3>Where do I get updates?</h3>
+    <p>Every new version is published on the same releases page linked on this page. Bookmark it and check back occasionally.</p>
+  </div>
+
+  <h2>📌 A Few Practical Tips</h2>
+  <div class="card">
+    <ul>
+      <li>Keep Recap-V2 in one dedicated folder so updates are simple to apply.</li>
+      <li>Close other heavy programs while solving, so Chrome has room to work smoothly.</li>
+      <li>If you use a proxy list, test the connections first; dead proxies cause failed attempts.</li>
+      <li>Use the visible browser mode when you first set things up, so you can see exactly what is happening.</li>
+      <li>Only download from the official releases page to avoid modified copies.</li>
+    </ul>
+  </div>
+
+  <footer>
+    Recap-V2 - ReCaptcha v2 &amp; Enterprise audio solver with real Chrome over raw CDP and offline/online speech-to-text. Official downloads: <a href="https://github.com/wilcojas/Recap-V2/releases">https://github.com/wilcojas/Recap-V2/releases</a>
+  </footer>
+
+</div>
 </body>
 </html>
